@@ -8,14 +8,14 @@
 
   
 ## 📌 About Me
-#### 교육 현장의 비효율을 기술로 혁신하는 **프로덕트 엔지니어**입니다.
+### 게임 개발 툴 구축 및 시스템 자동화에 집중하는 프로그래머입니다.
 
-✅ **실무 기반의 에듀테크(EduTech) 도메인 전문가**
-- 2년간 코딩 학원 강사로 근무하며 학생과 교육자의 페인포인트(Pain-point)를 최전선에서 경험했습니다.
+✅ **도구 개발 및 프로세스 자동화를 통한 문제 해결 역량**
+- 2년간 교육 현장에서 반복되는 수작업을 자동화하는 전용 툴과 데이터 처리 시스템을 직접 구축했습니다.
 - NYPC, KOI 등 알고리즘 대회 지도 경험을 바탕으로, 단순한 코드 작성을 넘어 '학습자 중심의 시스템'이 어떻게 설계되어야 하는지 깊이 이해하고 있습니다.
 
-✅ **AI 활용 및 끈질긴 문제 해결 능력 (In-house 서비스 개발)**
-- 수동적인 학원 행정 업무를 자동화하기 위해 **Python/Flask 기반의 학생 관리 및 진도 시각화 서비스**를 직접 기획하고 배포했습니다.
+✅ **데이터 파싱 및 실시간 처리 중심의 툴/서비스 개발**
+- 업무 절차 효율화를 위해 Python/Flask 및 JSON 데이터 파싱 기술 기반의 인하우스 데이터 관리 툴 및 진도 시각화 시스템을 구축했습니다.
 - LLM(Codex 등)을 적극 도입하여 개발 생산성을 극대화하는 한편, AI가 처리하지 못하는 복잡한 비정형 데이터(JSON 파싱 등)와 예외 상황을 직접 끈질기게 디버깅하며 서비스 정합성을 높였습니다.
 
 ✅ **도구의 한계를 넘어서는 '메이커(Maker)'의 실행력**
@@ -30,7 +30,7 @@
 ![sleepyhood's github stats](https://github-readme-stats.vercel.app/api?username=sleepyhood&show_icons=true)
 -->
 
-[![sleepyhood's github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=sleepyhood&show_icons=true&hide_border=true&title_color=004386&icon_color=004386&layout=compact)](https://github.com/sleepyhood)
+<!--[![sleepyhood's github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=sleepyhood&show_icons=true&hide_border=true&title_color=004386&icon_color=004386&layout=compact)](https://github.com/sleepyhood)-->
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=smartosw)](https://solved.ac/smartosw/)
 
 
@@ -42,6 +42,29 @@
 ---
 
 ## ⌨️ Skills
+
+### 🎮 Languages & Core Systems
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C](https://img.shields.io/badge/c-%23A8B9CC.svg?style=for-the-badge&logo=c&logoColor=white)
+
+### 🛠️ Tools & Systems Automation
+![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+
+### 📊 Data & Processing
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+
+
+<!--## ⌨️ Skills
 ### 🕸️Front End & Back End🕸️
 
   <img src="https://img.shields.io/badge/html5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/css3-1572B6?style=flat-square&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/> <img src="https://img.shields.io/badge/react-61DAFB?style=flat-square&logo=react&logoColor=white"/>
@@ -58,6 +81,7 @@
 <img src="https://img.shields.io/badge/scratch-4D97FF?style=flat-square&logo=scratch&logoColor=white"/> <img src="https://img.shields.io/badge/arduino-00878F?style=flat-square&logo=arduino&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
 <img src = "https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=java&logoColor=white"/>
 
+-->
 ***
 
 
@@ -74,10 +98,10 @@
 
 | 프로젝트 | 설명 | 역할 및 성과 | 링크 |
 |----------|------|-------------|------|
-| **학원 인하우스 서비스 개발** <br>*(학습 데이터 자동화 시스템)* | 기존 수동 학생 관리의 비효율을 해결하기 위해, 프로그래밍 교육 사이트 데이터를 연동한 맞춤형 학습 트래커(Tracker) 구축 | Flask 기반 백엔드 API/DB 설계 및 데이터 분석 UI 구현 <br> ⚡ **성과 요약:** <br> 1. LLM을 활용한 개발 리드타임 단축 <br> 2. AI가 놓치는 비정형 웹 데이터(JSON) 파싱 로직 직접 구현 및 정합성 확보 <br> 3. 강사진의 학생 진도·숙제 관리 행정 소요 시간 대폭 단축 | [🔗 보기](https://github.com/sleepyhood/learning-tracker-api) |
+| **학원 인하우스 툴 개발** <br>*(학습 데이터 자동 처리 파이프라인)* | 수동 처리 절차 개선을 위해 비정형 웹 데이터(JSON) 파싱 및 모니터링 시각화 기능을 갖춘 인하우스 데이터 관리 툴 구축 | Flask 기반 백엔드 API/DB 설계 및 데이터 분석 UI 구현 <br> ⚡ **성과 요약:** <br> 1. LLM을 활용한 개발 리드타임 단축 <br> 2. AI가 놓치는 비정형 웹 데이터(JSON) 파싱 로직 직접 구현 및 정합성 확보 <br> 3. 강사진의 학생 진도·숙제 관리 행정 소요 시간 대폭 단축 | [🔗 보기](https://github.com/sleepyhood/learning-tracker-api) |
 | **AWS 온라인 강의 제작 (외주)** | AWS 기반 **50분 × 15주 분량 강의 녹화** 및 학습용 실습 자료 제작 | 강의 기획·스크립트 작성·녹화 수행 <br> ⚡ 기여: 학습용 실습 자료 제작, 강의 품질 관리 | [🔗 보기](https://github.com/sleepyhood/250810-cloud-computing-public) |
 | **Streaming Blur Service (캡스톤)** | 실시간 영상 스트리밍에 **인물 블러 처리 및 욕설 검출** 기능 제공 | Flask + OpenCV, WebRTC 적용 / 팀 프로젝트 리드 <br> ⚡ 기여: WebRTC 지연 문제 해결, OpenCV 최적화, 팀 협업 조율 | [🔗 보기](https://github.com/sleepyhood/Capstone_Design) |
-| **Scratch2 기반 모의고사 채점기** | Scratch 코드 자동 검증 및 채점 환경 구축 | Python + HTML 기반 채점기 / 학원 교재와 연계 <br> ⚡ 기여: 자동 채점 로직 구현, UI 개선 | [🔗 보기](https://github.com/sleepyhood/scratch_exam) |
+| **Scratch2 JSON 데이터 기반 자동 채점 및 검증 엔진** | 블록 코딩 데이터 구조를 파싱/분석하여 정답 여부를 정적으로 검증하는 자동 채점 파이프라인 구축 | Python + HTML 기반 채점기 / 학원 교재와 연계 <br> ⚡ 기여: 자동 채점 로직 구현, UI 개선 | [🔗 보기](https://github.com/sleepyhood/scratch_exam) |
 | **Microbial-based_disease_classification** | 미생물 데이터 기반 질병 분류 및 특징 선택 연구 | Python, scikit-learn 활용 / 수업 연구 프로젝트 최우수 성적 <br> ⚡ 기여: 데이터 전처리 및 모델 성능 비교, 변수 선택 전략 | [🔗 보기](https://github.com/sleepyhood/Microbial-based_disease_classification) |
 | **NYPC 1라운드 대비 교안** | 넥슨 청소년 프로그래밍 챌린지 대비 문제풀이 및 해설 자료 제작 | 문제 풀이 가이드라인 작성 및 수업 진행 <br> ⚡ 기여: 문제 분석 및 해설 작성, 수업 자료 구조화 | [🔗 보기](https://github.com/sleepyhood/250809_NYPC_1Round) |
 
