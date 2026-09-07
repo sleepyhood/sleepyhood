@@ -4,40 +4,26 @@
 
 ***
   
-<!--[![sleepyhood](https://img.shields.io/badge/medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@smartosw) <img src="https://img.shields.io/badge/gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/>-->
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:smartosw@korea.ac.kr)
+[![Solved.ac](https://img.shields.io/badge/Solved.ac-00C73C?style=flat-square&logo=solved.ac&logoColor=white)](https://solved.ac/smartosw)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@smartosw)
 
-  
 ## 📌 About Me
-### 게임 개발 툴 구축 및 시스템 자동화에 집중하는 프로그래머입니다.
+### 반복 수작업을 없애는 시스템 자동화와 데이터 파이프라인을 구축하는 소프트웨어 엔지니어 오승원입니다.
 
-✅ **도구 개발 및 프로세스 자동화를 통한 문제 해결 역량**
-- 2년간 교육 현장에서 반복되는 수작업을 자동화하는 전용 툴과 데이터 처리 시스템을 직접 구축했습니다.
-- NYPC, KOI 등 알고리즘 대회 지도 경험을 바탕으로, 단순한 코드 작성을 넘어 '학습자 중심의 시스템'이 어떻게 설계되어야 하는지 깊이 이해하고 있습니다.
+- **업무 프로세스 자동화와 현장 중심 시스템 구축**
+  - 2년간 교육 현장에서 반복되는 수작업을 줄이고자 전용 업무 도구와 데이터 처리 시스템을 직접 설계·운영했습니다.
+  - NYPC, KOI 등 정보올림피아드 알고리즘 지도와 실무 운영 경험을 바탕으로, 실제 사용자가 매일 쓰는 환경에 최적화된 견고한 시스템을 만듭니다.
 
-✅ **데이터 파싱 및 실시간 처리 중심의 툴/서비스 개발**
-- 업무 절차 효율화를 위해 Python/Flask 및 JSON 데이터 파싱 기술 기반의 인하우스 데이터 관리 툴 및 진도 시각화 시스템을 구축했습니다.
-- LLM(Codex 등)을 적극 도입하여 개발 생산성을 극대화하는 한편, AI가 처리하지 못하는 복잡한 비정형 데이터(JSON 파싱 등)와 예외 상황을 직접 끈질기게 디버깅하며 서비스 정합성을 높였습니다.
+- **비정형 데이터 파싱 및 백엔드 파이프라인**
+  - Python(Flask/FastAPI)과 Google Apps Script(GAS)를 활용해 웹 데이터(JSON)와 업무 문서를 실시간 동기화하고 진도를 시각화하는 인하우스 관리 도구를 개발했습니다.
+  - LLM을 도구로 활용해 프로토타이핑 속도를 높이는 한편, AI가 놓치는 비정형 데이터 파싱 예외와 엣지 케이스는 직접 테스트 코드를 작성하고 집요하게 디버깅해 데이터 정합성을 확보합니다.
 
-✅ **도구의 한계를 넘어서는 '메이커(Maker)'의 실행력**
-- 환경의 제약에 좌절하기보다, 당장 가진 도구들을 활용해 눈앞의 문제를 해결하고 쓸모 있는 결과물을 만들어내는 과정을 사랑합니다.
-- 웹 백엔드, AI 응용(OpenCV)부터 클라우드 환경까지, '문제 해결'이라는 목적을 달성하기 위해 필요한 기술이라면 주저 없이 학습하고 서비스에 적용합니다.
+- **목적 지향적인 빠른 실행력 (Maker's Mindset)**
+  - 주어진 환경적 제약 안에서 가용한 도구를 유연하게 조합해 실질적인 가치를 만드는 프로덕트를 완성합니다.
+  - 웹 백엔드, OpenCV 영상 처리, 클라우드 환경 등 문제 해결에 필요한 기술이라면 주저 없이 습득하여 프로덕션에 적용합니다.
 
-
-
-<!--
-[![Solved.ac Profile](http://mazassumnida.wtf/api/mini/generate_badge?boj=smartosw)](https://solved.ac/smartosw)
-
-![sleepyhood's github stats](https://github-readme-stats.vercel.app/api?username=sleepyhood&show_icons=true)
--->
-
-<!--[![sleepyhood's github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=sleepyhood&show_icons=true&hide_border=true&title_color=004386&icon_color=004386&layout=compact)](https://github.com/sleepyhood)-->
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=smartosw)](https://solved.ac/smartosw/)
-
-
-<!--<span style="color:red"> 📌 React 기반 포트폴리오 페이지: 현재 개편 중입니다. (곧 업데이트 예정) </span>-->
-
-
-<!--[port]: https://sleepyhood.github.io/osw_portfolio/#/-->
 
 ---
 
@@ -67,34 +53,7 @@
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
 
-<!--## ⌨️ Skills
-### 🕸️Front End & Back End🕸️
-
-  <img src="https://img.shields.io/badge/html5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/css3-1572B6?style=flat-square&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/> <img src="https://img.shields.io/badge/react-61DAFB?style=flat-square&logo=react&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/mysql-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white"/> 
-
-### 🤖Machine Learning & Data Science🤖
-
-<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=R&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/> <img src="https://img.shields.io/badge/tensorflow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/scikitlearn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/opencv-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-
-
-### 🏫Education🏫
-
-<img src="https://img.shields.io/badge/scratch-4D97FF?style=flat-square&logo=scratch&logoColor=white"/> <img src="https://img.shields.io/badge/arduino-00878F?style=flat-square&logo=arduino&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src = "https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=java&logoColor=white"/>
-
--->
 ***
-
-
-<!--
-[![sleepyhood](https://github.com/sleepyhood/sleepyhood/assets/69490791/bacaac93-ca47-486b-8a82-68b8b919a032)](https://github.com/sleepyhood/COVID19_Classification) 
-[![sleepyhood](https://github.com/sleepyhood/sleepyhood/assets/69490791/fae58ba2-cf82-49b7-8646-8bd0e9c74840)](https://github.com/sleepyhood/FIFA_Crawling) 
-[![sleepyhood](https://github.com/sleepyhood/sleepyhood/assets/69490791/4d2865d5-90c5-4345-bdf9-1d0a0265644d)](https://github.com/sleepyhood/Capstone_Design) 
-[![sleepyhood](https://github.com/sleepyhood/sleepyhood/assets/69490791/f93ab8c0-1301-4e2c-8af0-99008a05559e)](https://github.com/sleepyhood/Microbial-based_disease_classification) 
-[![sleepyhood](https://github.com/sleepyhood/sleepyhood/assets/69490791/9846deca-27a1-4123-a8b7-6e3cf3e82cd1)](https://github.com/sleepyhood/Titanic_Survivor_Predictions) 
--->
 
 
 ## 🧪 Featured Projects
