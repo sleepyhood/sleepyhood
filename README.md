@@ -4,7 +4,7 @@
 
 ***
   
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:smartosw@korea.ac.kr)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:oseungwon67@gmail.com)
 [![Solved.ac](https://img.shields.io/badge/Solved.ac-00C73C?style=flat-square&logo=solved.ac&logoColor=white)](https://solved.ac/smartosw)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@smartosw)
 
