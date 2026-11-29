@@ -24,7 +24,6 @@
   - 웹 백엔드, OpenCV 영상 처리, 클라우드 환경 등 문제 해결에 필요한 기술이라면 주저 없이 습득하여 프로덕션에 적용합니다.
 
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=sleepyhood)](https://solved.ac/sleepyhood/)
-![Programmers Badge](https://raw.githubusercontent.com/sleepyhood/Programmers_Badge_Generator/main/result/result.svg)
 
 ---
 
