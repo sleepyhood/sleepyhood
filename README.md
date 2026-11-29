@@ -5,7 +5,7 @@
 ***
   
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:oseungwon67@gmail.com)
-[![Solved.ac](https://img.shields.io/badge/Solved.ac-00C73C?style=flat-square&logo=solved.ac&logoColor=white)](https://solved.ac/smartosw)
+[![Solved.ac](https://img.shields.io/badge/Solved.ac-00C73C?style=flat-square&logo=solved.ac&logoColor=white)](https://solved.ac/sleepyhood)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@smartosw)
 
 ## 📌 About Me
@@ -23,7 +23,7 @@
   - 주어진 환경적 제약 안에서 가용한 도구를 유연하게 조합해 실질적인 가치를 만드는 프로덕트를 완성합니다.
   - 웹 백엔드, OpenCV 영상 처리, 클라우드 환경 등 문제 해결에 필요한 기술이라면 주저 없이 습득하여 프로덕션에 적용합니다.
 
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=smartosw)](https://solved.ac/smartosw/)
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=sleepyhood)](https://solved.ac/sleepyhood/)
 
 ---
 
